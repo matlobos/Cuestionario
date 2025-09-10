@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+      <!--Fuentes --> 
+    <!--Fuente de boxixcons-->
+  <link rel="stylesheet" href="https://unpkg.com/boxicons@latest/css/boxicons.min.css">
+  <!--Fuente de remixicon-->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet"/>
+    <!-- Fuente de google fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inconsolata:wdth,wght@50..200,200..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <div class="container">
+    <h1>Bienvenidos al día 3/7 del challenge "JavaScript"</h1>
+
+<div class="preguntas">
+    <h2>¿Que area de la programación quieres aprender?</h2>
+        <select id="area" class="selector" onchange="primerRespuesta()">
+        <option value="0">Selecciona:</option>
+        <option value="1">Back-end</option>
+        <option value="2">Front-end</option>
+        </select>
+</div>
+<div id="preguntaFrontEnd" class="preguntas" style="display:none;">
+    <h2>Dentro de Front-end, ¿qué quieres aprender?:</h2>
+    <select id="front" class="selector" onchange="segundaRespuesta()">
+        <option value="3">Selecciona:</option>
+        <option value="4">React</option>
+        <option value="5">Vue</option>
+    </select>
+</div>
+
+<div id="preguntaBackEnd" class="preguntas" style="display:none;">
+    <h2>Dentro de Back-end, ¿qué quieres aprender?:</h2>
+    <select id="back" class="selector" onchange="segundaRespuesta()">
+        <option value="6">Selecciona:</option>
+        <option value="7">C#</option>
+        <option value="8">Java</option>
+    </select>   
+</div>
+
+<div id="preguntaEspecializacion" class="preguntas" style="display:none;">
+    <h2>¿Quieres Especializarte o ser Fullstack?:</h2>
+    <select id="especializacion" class="selector" onchange="terceraRespuesta()">
+        <option value="9">Selecciona:</option>
+        <option value="10">Especialización</option>
+        <option value="11">Fullstack</option>
+    </select>     
+</div>
+
+<div id="preguntaOtrasTecnologias" class="preguntas" style="display:none;">
+    <h2>¿Que otras tecnologías te gustaria aprender?:</h2>
+    <textarea id="texto"></textarea>
+</div>
+
+<div id="button" class="button" style="display:none;">
+    <button id="miBoton">Enviar</button>
+</div>
+
+</div>
+</body>
+<script src="tecnologias.js"></script>
+</html>
